@@ -1,6 +1,4 @@
 # Table of contents 
-1. [Title](# Document) 
-
 
 # Document
 ## Education
