@@ -1,15 +1,20 @@
 # Table of contents 
 
 
-# Document
-## Education d
+# Career Objective 
+
+Seeking an engineering position in a reputed organization to utilize my versatile skills and abilities that offer professional growth while being resourceful, innovative and flexible.
+
+
+## Educational Qualifications
 
 
 
 
-| col 1 | col 2 | col 3 | col 4 |
+| Course |  College\ Institution | Board\ University | Year of Passing |
 ---|---|---|---
-B. Tech | ECE | CMR Institute of Technology | Hyderabad# 
+B. Tech | CMR Institute of Technology | JNTUH | 2012
+Intermediate (M.P.C) | Narayana junior college | Board of Intermediate Education | 2008 
+10th board | St. Andrews High School | SSC | 2006
 
-
-![logo](https://github.com/sameerakonduri/hello-world/blob/main/925895596s.png)
+//github.com/sameerakonduri/hello-world/blob/main/925895596s.png)
