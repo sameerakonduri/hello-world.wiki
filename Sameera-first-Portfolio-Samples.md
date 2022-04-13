@@ -1,12 +1,12 @@
 # Table of contents 
-
+1. [Education Qualification](#Education-Qualification)
 
 # Career Objective 
 
 Seeking an engineering position in a reputed organization to utilize my versatile skills and abilities that offer professional growth while being resourceful, innovative and flexible.
 
 
-## Educational Qualifications
+## Education Qualification
 
 
 
