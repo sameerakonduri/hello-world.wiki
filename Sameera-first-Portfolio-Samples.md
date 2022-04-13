@@ -17,4 +17,5 @@ B. Tech | CMR Institute of Technology | JNTUH | 2012
 Intermediate (M.P.C) | Narayana junior college | Board of Intermediate Education | 2008 
 10th board | St. Andrews High School | SSC | 2006
 
-//github.com/sameerakonduri/hello-world/blob/main/925895596s.png)
+
+![logo](https://github.com/sameerakonduri/hello-world/blob/main/925895596s.png)
