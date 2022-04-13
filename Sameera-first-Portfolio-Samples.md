@@ -1,5 +1,6 @@
 # Table of contents 
-1. [Education Qualification](#Education-Qualification)
+1. [Career Objective](#Career-Objective)
+2. [Education Qualification](#Education-Qualification)
 
 # Career Objective 
 
